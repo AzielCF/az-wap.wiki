@@ -2,7 +2,7 @@ Welcome to the **AZ-WAP** documentation. This wiki covers the most important asp
 
 ## Quick Navigation
 
-- [[Multi-Instance-Configuration]] - Managing multiple WhatsApp sessions
+- [[Multi-Instance-Configuration]] - Managing multiple WhatsApp sessionshttps://github.com/AzielCF/az-wap/wiki/_new
 - [[Chatwoot-Integration]] - Connecting with Chatwoot (important considerations)
 - [[Bot-System]] - AI Bot system that works independently
 
