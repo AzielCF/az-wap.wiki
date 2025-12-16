@@ -1,5 +1,3 @@
-# Multi-Instance Configuration
-
 AZ-WAP supports managing **multiple WhatsApp sessions** in a single server deployment. Each instance is identified by a unique token.
 
 ## Creating an Instance

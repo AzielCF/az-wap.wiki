@@ -2,14 +2,8 @@
 
 - [[Home]]
 
-# Multi-Instance
-
-- [[Multi-Instance-Configuration]]
-
-# Chatwoot
-
-- [[Chatwoot-Integration]]
-
-# Bots
-
-- [[Bot-System]]
+**Setup**
+ 
+- [[Multi-Instance Configuration|Multi-Instance-Configuration]]
+  - [[Chatwoot Integration|Chatwoot-Integration]]
+  - [[Bot System|Bot-System]]

@@ -1,5 +1,3 @@
-# AZ-WAP Wiki
-
 Welcome to the **AZ-WAP** documentation. This wiki covers the most important aspects of configuring and using the multi-session WhatsApp API.
 
 ## Quick Navigation

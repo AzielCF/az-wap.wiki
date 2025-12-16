@@ -1,5 +1,3 @@
-# Bot System
-
 AZ-WAP includes a **reusable AI bot system** that operates independently from WhatsApp. This architecture allows the bot to be used with multiple communication channels.
 
 ## Key Advantage: External Reusability

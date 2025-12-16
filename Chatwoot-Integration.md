@@ -1,5 +1,3 @@
-# Chatwoot Integration
-
 AZ-WAP integrates with [Chatwoot](https://www.chatwoot.com/) to sync WhatsApp conversations with your support platform.
 
 ## ⚠️ Critical Configuration Warning
